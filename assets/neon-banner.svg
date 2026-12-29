@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0b14"/>
+      <stop offset="1" stop-color="#140a1e"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.5"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#0d0b14" opacity="0.22"/>
+    </pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- фон + CRT-эффекты -->
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#scan)"/>
+  <rect width="1200" height="280" fill="url(#vig)"/>
+
+  <!-- неоновая рамка -->
+  <rect x="8" y="8" width="1184" height="264" rx="12" fill="none" stroke="#ff2e97" stroke-width="2.5" filter="url(#glow)"/>
+  <rect x="16" y="16" width="1168" height="248" rx="8" fill="none" stroke="#22d3ee" stroke-width="1" opacity="0.35"/>
+
+  <!-- пиксельная кошка -->
+  <g transform="translate(70,60)" filter="url(#glow)">
+      <rect x="15" y="0" width="15" height="15" fill="#b026ff"/>
+      <rect x="180" y="0" width="15" height="15" fill="#b026ff"/>
+      <rect x="15" y="15" width="15" height="15" fill="#b026ff"/>
+      <rect x="30" y="15" width="15" height="15" fill="#b026ff"/>
+      <rect x="165" y="15" width="15" height="15" fill="#b026ff"/>
+      <rect x="180" y="15" width="15" height="15" fill="#b026ff"/>
+      <rect x="15" y="30" width="15" height="15" fill="#b026ff"/>
+      <rect x="30" y="30" width="15" height="15" fill="#b026ff"/>
+      <rect x="45" y="30" width="15" height="15" fill="#b026ff"/>
+      <rect x="150" y="30" width="15" height="15" fill="#b026ff"/>
+      <rect x="165" y="30" width="15" height="15" fill="#b026ff"/>
+      <rect x="180" y="30" width="15" height="15" fill="#b026ff"/>
+      <rect x="15" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="30" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="45" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="60" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="75" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="90" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="105" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="120" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="135" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="150" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="165" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="180" y="45" width="15" height="15" fill="#ff2e97"/>
+      <rect x="15" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="30" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="45" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="60" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="75" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="90" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="105" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="120" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="135" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="150" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="165" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="180" y="60" width="15" height="15" fill="#ff2e97"/>
+      <rect x="15" y="75" width="15" height="15" fill="#ff2e97"/>
+      <rect x="30" y="75" width="15" height="15" fill="#ff2e97"/>
+      <rect x="45" y="75" width="15" height="15" fill="#22d3ee"/>
+      <rect x="60" y="75" width="15" height="15" fill="#ff2e97"/>
+      <rect x="75" y="75" width="15" height="15" fill="#ff2e97"/>
+      <rect x="90" y="75" width="15" height="15" fill="#ff2e97"/>
+      <rect x="105" y="75" width="15" height="15" fill="#ff2e97"/>
+      <rect x="120" y="75" width="15" height="15" fill="#ff2e97"/>
+      <rect x="135" y="75" width="15" height="15" fill="#ff2e97"/>
+      <rect x="150" y="75" width="15" height="15" fill="#22d3ee"/>
+      <rect x="165" y="75" width="15" height="15" fill="#ff2e97"/>
+      <rect x="180" y="75" width="15" height="15" fill="#ff2e97"/>
+      <rect x="15" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="30" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="45" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="60" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="75" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="90" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="105" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="120" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="135" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="150" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="165" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="180" y="90" width="15" height="15" fill="#ff2e97"/>
+      <rect x="15" y="105" width="15" height="15" fill="#ff2e97"/>
+      <rect x="30" y="105" width="15" height="15" fill="#ff2e97"/>
+      <rect x="45" y="105" width="15" height="15" fill="#ff2e97"/>
+      <rect x="60" y="105" width="15" height="15" fill="#ff2e97"/>
+      <rect x="75" y="105" width="15" height="15" fill="#0d0b14"/>
+      <rect x="90" y="105" width="15" height="15" fill="#ff2e97"/>
+      <rect x="105" y="105" width="15" height="15" fill="#ff2e97"/>
+      <rect x="120" y="105" width="15" height="15" fill="#0d0b14"/>
+      <rect x="135" y="105" width="15" height="15" fill="#ff2e97"/>
+      <rect x="150" y="105" width="15" height="15" fill="#ff2e97"/>
+      <rect x="165" y="105" width="15" height="15" fill="#ff2e97"/>
+      <rect x="180" y="105" width="15" height="15" fill="#ff2e97"/>
+      <rect x="30" y="120" width="15" height="15" fill="#ff2e97"/>
+      <rect x="45" y="120" width="15" height="15" fill="#ff2e97"/>
+      <rect x="60" y="120" width="15" height="15" fill="#ff2e97"/>
+      <rect x="75" y="120" width="15" height="15" fill="#ff2e97"/>
+      <rect x="90" y="120" width="15" height="15" fill="#ff2e97"/>
+      <rect x="105" y="120" width="15" height="15" fill="#ff2e97"/>
+      <rect x="120" y="120" width="15" height="15" fill="#ff2e97"/>
+      <rect x="135" y="120" width="15" height="15" fill="#ff2e97"/>
+      <rect x="150" y="120" width="15" height="15" fill="#ff2e97"/>
+      <rect x="165" y="120" width="15" height="15" fill="#ff2e97"/>
+      <rect x="45" y="135" width="15" height="15" fill="#ff2e97"/>
+      <rect x="60" y="135" width="15" height="15" fill="#ff2e97"/>
+      <rect x="75" y="135" width="15" height="15" fill="#ff2e97"/>
+      <rect x="90" y="135" width="15" height="15" fill="#ff2e97"/>
+      <rect x="105" y="135" width="15" height="15" fill="#ff2e97"/>
+      <rect x="120" y="135" width="15" height="15" fill="#ff2e97"/>
+      <rect x="135" y="135" width="15" height="15" fill="#ff2e97"/>
+      <rect x="150" y="135" width="15" height="15" fill="#ff2e97"/>
+  </g>
+      <g filter="url(#glow)">
+      <rect x="68" y="30" width="10" height="10" fill="#ff66cc"/>
+      <rect x="78" y="30" width="10" height="10" fill="#ff66cc"/>
+      <rect x="98" y="30" width="10" height="10" fill="#ff66cc"/>
+      <rect x="108" y="30" width="10" height="10" fill="#ff66cc"/>
+      <rect x="58" y="40" width="10" height="10" fill="#ff66cc"/>
+      <rect x="68" y="40" width="10" height="10" fill="#ff66cc"/>
+      <rect x="78" y="40" width="10" height="10" fill="#ff66cc"/>
+      <rect x="88" y="40" width="10" height="10" fill="#ff66cc"/>
+      <rect x="98" y="40" width="10" height="10" fill="#ff66cc"/>
+      <rect x="108" y="40" width="10" height="10" fill="#ff66cc"/>
+      <rect x="118" y="40" width="10" height="10" fill="#ff66cc"/>
+      <rect x="58" y="50" width="10" height="10" fill="#ff66cc"/>
+      <rect x="68" y="50" width="10" height="10" fill="#ff66cc"/>
+      <rect x="78" y="50" width="10" height="10" fill="#ff66cc"/>
+      <rect x="88" y="50" width="10" height="10" fill="#ff66cc"/>
+      <rect x="98" y="50" width="10" height="10" fill="#ff66cc"/>
+      <rect x="108" y="50" width="10" height="10" fill="#ff66cc"/>
+      <rect x="118" y="50" width="10" height="10" fill="#ff66cc"/>
+      <rect x="68" y="60" width="10" height="10" fill="#ff66cc"/>
+      <rect x="78" y="60" width="10" height="10" fill="#ff66cc"/>
+      <rect x="88" y="60" width="10" height="10" fill="#ff66cc"/>
+      <rect x="98" y="60" width="10" height="10" fill="#ff66cc"/>
+      <rect x="108" y="60" width="10" height="10" fill="#ff66cc"/>
+      <rect x="78" y="70" width="10" height="10" fill="#ff66cc"/>
+      <rect x="88" y="70" width="10" height="10" fill="#ff66cc"/>
+      <rect x="98" y="70" width="10" height="10" fill="#ff66cc"/>
+      <rect x="88" y="80" width="10" height="10" fill="#ff66cc"/>
+      </g>
+
+  <!-- терминальный текст -->
+  <g font-family="&quot;Courier New&quot;, Consolas, monospace">
+    
+    <text x="340" y="78" font-size="15" fill="#9d9dad">root@neon-cat:~$ ssh dorothy-sh@night.city</text>
+    <text x="340" y="126" font-size="30" font-weight="bold" fill="#ff66cc" filter="url(#glow)">dorothy-sh :: system ready</text>
+    <text x="340" y="164" font-size="18" fill="#f8f8f2">&gt; write bots &amp; low-level code</text>
+    <text x="340" y="214" font-size="16" fill="#22d3ee">Press DEL to enter SETUP</text>
+    <text x="340" y="248" font-size="13" fill="#a855f7" opacity="0.85">Phoenix BIOS — Floppy disk(s) fail (40)</text>
+
+  </g>
+
+  <!-- курсор -->
+  <rect x="700" y="196" width="13" height="22" fill="#ff2e97">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>

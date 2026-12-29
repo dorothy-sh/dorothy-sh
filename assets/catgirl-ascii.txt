@@ -1,0 +1,25 @@
+        /\_/\
+       ( o.o )   neon catgirl hacker
+        > ^ <    dorothy-sh :: system ready
+
+      /\_____/\
+     /  o   o  \
+    ( ==  ^  == )
+     )         (
+    (           )
+   ( (  )   (  ) )
+  (__(__)___(__)__)
+      ~~~~~~~~
+   press DEL to enter SETUP
+
+  ──▄▄───▄▄───
+ ──▀▀▄─▄▀▀───
+ ─────█──────   🩷 💜 💙
+ ───▄█▄▄█▄───
+
+ Phoenix BIOS v6.00PG
+ Memory Test : 65536K OK
+ Floppy disk(s) fail (40)
+ Liza.exe loaded ........ OK
+ heart.service .......... running
+ Press DEL to enter SETUP
